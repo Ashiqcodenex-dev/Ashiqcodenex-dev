@@ -1,0 +1,566 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 610" width="1180" height="610" role="img" aria-label="Mohammed Ashiq K - Software Engineer GitHub Profile Banner Light Theme">
+  <defs>
+    <!-- Background gradient -->
+    <radialGradient id="bgGrad1L" cx="20%" cy="30%" r="60%">
+      <stop offset="0%" stop-color="#dbeafe" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bgGrad2L" cx="80%" cy="70%" r="60%">
+      <stop offset="0%" stop-color="#d1fae5" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bgGrad3L" cx="50%" cy="20%" r="50%">
+      <stop offset="0%" stop-color="#ede9fe" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- ASCII gradient - animated for light -->
+    <linearGradient id="asciiGradL" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2563EB">
+        <animate attributeName="stop-color" values="#2563EB;#7C3AED;#0891B2;#2563EB" dur="5s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="50%" stop-color="#06B6D4">
+        <animate attributeName="stop-color" values="#06B6D4;#2563EB;#7C3AED;#06B6D4" dur="5s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#10B981">
+        <animate attributeName="stop-color" values="#10B981;#06B6D4;#2563EB;#10B981" dur="5s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+
+    <!-- Accent gradient for headings/borders -->
+    <linearGradient id="accentGradL" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="50%" stop-color="#06B6D4"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+
+    <!-- Shimmer gradient for border -->
+    <linearGradient id="shimmerGradL" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="rgba(15,23,42,0)"/>
+      <stop offset="40%" stop-color="rgba(37,99,235,0.5)"/>
+      <stop offset="60%" stop-color="rgba(6,182,212,0.7)"/>
+      <stop offset="100%" stop-color="rgba(15,23,42,0)"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-1 0;1 0;-1 0" dur="3s" repeatCount="indefinite"/>
+    </linearGradient>
+
+    <!-- Pill gradient light -->
+    <linearGradient id="pillGradL" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#06B6D4" stop-opacity="0.08"/>
+    </linearGradient>
+
+    <!-- Glow filters (softer for light mode) -->
+    <filter id="glowCyanL" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2" result="coloredBlur"/>
+      <feMerge><feMergeNode in="coloredBlur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="glowPurpleL" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="2" result="coloredBlur"/>
+      <feMerge><feMergeNode in="coloredBlur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="softGlowL" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="textShadowL">
+      <feDropShadow dx="0" dy="0" stdDeviation="2" flood-color="#06B6D4" flood-opacity="0.4"/>
+    </filter>
+    <filter id="nameShadowL">
+      <feDropShadow dx="0" dy="0" stdDeviation="4" flood-color="#2563EB" flood-opacity="0.5"/>
+    </filter>
+
+    <!-- Clip paths -->
+    <clipPath id="mainClipL">
+      <rect width="1180" height="610" rx="20" ry="20"/>
+    </clipPath>
+    <clipPath id="asciiClipL">
+      <rect x="20" y="20" width="408" height="570"/>
+    </clipPath>
+
+    <!-- Noise texture -->
+    <filter id="noiseL" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="3" stitchTiles="stitch" result="noiseOut"/>
+      <feColorMatrix type="saturate" values="0" in="noiseOut" result="grayNoise"/>
+      <feBlend in="SourceGraphic" in2="grayNoise" mode="overlay" result="noisy"/>
+      <feComposite in="noisy" in2="SourceGraphic" operator="in"/>
+    </filter>
+
+    <!-- Glass reflection light -->
+    <linearGradient id="glassReflectL" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="rgba(255,255,255,0.7)"/>
+      <stop offset="40%" stop-color="rgba(255,255,255,0.3)"/>
+      <stop offset="100%" stop-color="rgba(255,255,255,0)"/>
+    </linearGradient>
+
+    <!-- Scanline gradient light -->
+    <linearGradient id="scanlineGradL" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="rgba(37,99,235,0)"/>
+      <stop offset="48%" stop-color="rgba(37,99,235,0)"/>
+      <stop offset="50%" stop-color="rgba(37,99,235,0.03)"/>
+      <stop offset="52%" stop-color="rgba(37,99,235,0)"/>
+      <stop offset="100%" stop-color="rgba(37,99,235,0)"/>
+    </linearGradient>
+  </defs>
+
+  <!-- ═══════════════════════════════════════════════
+       MAIN CANVAS LIGHT
+  ═══════════════════════════════════════════════ -->
+  <g clip-path="url(#mainClipL)">
+
+    <!-- Base background -->
+    <rect width="1180" height="610" fill="#FFFFFF"/>
+
+    <!-- Animated radial background glows -->
+    <rect width="1180" height="610" fill="url(#bgGrad1L)">
+      <animate attributeName="opacity" values="0.6;1;0.6" dur="8s" repeatCount="indefinite"/>
+    </rect>
+    <rect width="1180" height="610" fill="url(#bgGrad2L)">
+      <animate attributeName="opacity" values="1;0.6;1" dur="6s" repeatCount="indefinite"/>
+    </rect>
+    <rect width="1180" height="610" fill="url(#bgGrad3L)">
+      <animate attributeName="opacity" values="0.8;1;0.4;0.8" dur="10s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Noise texture overlay (very subtle) -->
+    <rect width="1180" height="610" fill="rgba(0,0,0,0.008)" filter="url(#noiseL)"/>
+
+    <!-- Grid pattern (very subtle for light) -->
+    <g opacity="0.06">
+      <line x1="0" y1="61" x2="1180" y2="61" stroke="#94A3B8" stroke-width="0.5"/>
+      <line x1="0" y1="122" x2="1180" y2="122" stroke="#94A3B8" stroke-width="0.5"/>
+      <line x1="0" y1="183" x2="1180" y2="183" stroke="#94A3B8" stroke-width="0.5"/>
+      <line x1="0" y1="244" x2="1180" y2="244" stroke="#94A3B8" stroke-width="0.5"/>
+      <line x1="0" y1="305" x2="1180" y2="305" stroke="#94A3B8" stroke-width="0.5"/>
+      <line x1="0" y1="366" x2="1180" y2="366" stroke="#94A3B8" stroke-width="0.5"/>
+      <line x1="0" y1="427" x2="1180" y2="427" stroke="#94A3B8" stroke-width="0.5"/>
+      <line x1="0" y1="488" x2="1180" y2="488" stroke="#94A3B8" stroke-width="0.5"/>
+      <line x1="0" y1="549" x2="1180" y2="549" stroke="#94A3B8" stroke-width="0.5"/>
+      <line x1="118" y1="0" x2="118" y2="610" stroke="#94A3B8" stroke-width="0.5"/>
+      <line x1="236" y1="0" x2="236" y2="610" stroke="#94A3B8" stroke-width="0.5"/>
+      <line x1="354" y1="0" x2="354" y2="610" stroke="#94A3B8" stroke-width="0.5"/>
+      <line x1="472" y1="0" x2="472" y2="610" stroke="#94A3B8" stroke-width="0.5"/>
+      <line x1="590" y1="0" x2="590" y2="610" stroke="#94A3B8" stroke-width="0.5"/>
+      <line x1="708" y1="0" x2="708" y2="610" stroke="#94A3B8" stroke-width="0.5"/>
+      <line x1="826" y1="0" x2="826" y2="610" stroke="#94A3B8" stroke-width="0.5"/>
+      <line x1="944" y1="0" x2="944" y2="610" stroke="#94A3B8" stroke-width="0.5"/>
+      <line x1="1062" y1="0" x2="1062" y2="610" stroke="#94A3B8" stroke-width="0.5"/>
+    </g>
+
+    <!-- ═══════════════════════════════════════════════
+         FLOATING PARTICLES (light, subtle)
+    ═══════════════════════════════════════════════ -->
+    <circle cx="80" cy="500" r="1.5" fill="#2563EB" opacity="0.3" filter="url(#glowCyanL)">
+      <animateMotion path="M0,0 Q20,-40 0,-80 Q-20,-40 0,0" dur="6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.3;0.1;0.3" dur="6s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="200" cy="80" r="1" fill="#7C3AED" opacity="0.25" filter="url(#glowPurpleL)">
+      <animateMotion path="M0,0 Q-15,30 0,60 Q15,30 0,0" dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.25;0.08;0.25" dur="8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="350" cy="300" r="1.2" fill="#10B981" opacity="0.2">
+      <animateMotion path="M0,0 Q10,-25 0,-50 Q-10,-25 0,0" dur="7s" repeatCount="indefinite" begin="1s"/>
+    </circle>
+    <circle cx="700" cy="550" r="1.5" fill="#06B6D4" opacity="0.25" filter="url(#glowCyanL)">
+      <animateMotion path="M0,0 Q25,-30 0,-60 Q-25,-30 0,0" dur="9s" repeatCount="indefinite" begin="2s"/>
+    </circle>
+    <circle cx="950" cy="100" r="1" fill="#7C3AED" opacity="0.3" filter="url(#glowPurpleL)">
+      <animateMotion path="M0,0 Q-10,20 0,40 Q10,20 0,0" dur="5s" repeatCount="indefinite" begin="0.5s"/>
+    </circle>
+    <circle cx="1100" cy="400" r="1.3" fill="#10B981" opacity="0.2">
+      <animateMotion path="M0,0 Q15,-35 0,-70 Q-15,-35 0,0" dur="10s" repeatCount="indefinite" begin="3s"/>
+    </circle>
+    <circle cx="550" cy="200" r="0.8" fill="#06B6D4" opacity="0.25">
+      <animateMotion path="M0,0 Q-20,15 0,30 Q20,15 0,0" dur="7s" repeatCount="indefinite" begin="1.5s"/>
+    </circle>
+    <circle cx="1050" cy="560" r="1.1" fill="#2563EB" opacity="0.2" filter="url(#glowPurpleL)">
+      <animateMotion path="M0,0 Q10,-30 0,-60 Q-10,-30 0,0" dur="8s" repeatCount="indefinite" begin="4s"/>
+    </circle>
+
+    <!-- ═══════════════════════════════════════════════
+         OUTER BORDER
+    ═══════════════════════════════════════════════ -->
+    <rect x="1" y="1" width="1178" height="608" rx="19" ry="19" fill="none" stroke="url(#shimmerGradL)" stroke-width="1.5" opacity="0.9"/>
+    <rect x="2" y="2" width="1176" height="606" rx="18" ry="18" fill="none" stroke="rgba(15,23,42,0.06)" stroke-width="0.5"/>
+
+    <!-- ═══════════════════════════════════════════════
+         LEFT PANEL - ASCII Terminal (Light)
+    ═══════════════════════════════════════════════ -->
+    <!-- Left panel background -->
+    <rect x="0" y="0" width="448" height="610" fill="#F8FAFC" opacity="0.95"/>
+    <rect x="0" y="0" width="448" height="610" fill="url(#glassReflectL)"/>
+
+    <!-- Drop shadow for left panel -->
+    <rect x="448" y="0" width="2" height="610" fill="url(#accentGradL)" opacity="0.3"/>
+
+    <!-- Terminal header bar -->
+    <rect x="16" y="20" width="416" height="32" rx="8" ry="8" fill="rgba(15,23,42,0.05)" stroke="rgba(15,23,42,0.07)" stroke-width="1"/>
+    <!-- Window dots -->
+    <circle cx="34" cy="36" r="5" fill="#FF5F57"/>
+    <circle cx="50" cy="36" r="5" fill="#FEBC2E"/>
+    <circle cx="66" cy="36" r="5" fill="#28C840"/>
+    <!-- Terminal title -->
+    <text x="224" y="40" text-anchor="middle" fill="#475569" font-family="'SF Mono','Fira Code',monospace" font-size="11" opacity="0.8">ashiq@portfolio:~</text>
+
+    <!-- ASCII Art Portrait - animated floating -->
+    <g clip-path="url(#asciiClipL)">
+      <g filter="url(#softGlowL)">
+        <g>
+          <animateTransform attributeName="transform" type="translate" values="0,0;0,-8;0,0" dur="4s" repeatCount="indefinite" additive="sum"/>
+
+          <text x="26" y="92" font-family="'SF Mono','Fira Code',monospace" font-size="8.2" fill="url(#asciiGradL)" opacity="0" letter-spacing="0.5">▓▓▓▓▓▒▒▒▒░░░░░░░░░░░░░░░░░░░░░░░░░░░▒▒▒▒▓▓▓▓<animate attributeName="opacity" values="0;1" dur="0.1s" begin="0.3s" fill="freeze"/></text>
+          <text x="26" y="104" font-family="'SF Mono','Fira Code',monospace" font-size="8.2" fill="url(#asciiGradL)" opacity="0" letter-spacing="0.5">▓▓▓▒▒░░░░░░░▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒░░░░░▒▒▒▒▒▒░░▒▓▓<animate attributeName="opacity" values="0;1" dur="0.1s" begin="0.42s" fill="freeze"/></text>
+          <text x="26" y="116" font-family="'SF Mono','Fira Code',monospace" font-size="8.2" fill="url(#asciiGradL)" opacity="0" letter-spacing="0.5">▓▓▒░░░░░▒▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▒▒░░░░░░░▒▓▓<animate attributeName="opacity" values="0;1" dur="0.1s" begin="0.54s" fill="freeze"/></text>
+          <text x="26" y="128" font-family="'SF Mono','Fira Code',monospace" font-size="8.2" fill="url(#asciiGradL)" opacity="0" letter-spacing="0.5">▓▒░░░▒▓▓█████████████████████████████▓▓▒░░░▒▓<animate attributeName="opacity" values="0;1" dur="0.1s" begin="0.66s" fill="freeze"/></text>
+          <text x="26" y="140" font-family="'SF Mono','Fira Code',monospace" font-size="8.2" fill="url(#asciiGradL)" opacity="0" letter-spacing="0.5">▒░░▒▓████  ░░░░░░░░░░░░░░░░░░░░  ████▓▒░░░▒▓<animate attributeName="opacity" values="0;1" dur="0.1s" begin="0.78s" fill="freeze"/></text>
+          <text x="26" y="152" font-family="'SF Mono','Fira Code',monospace" font-size="8.2" fill="url(#asciiGradL)" opacity="0" letter-spacing="0.5">▒░▒▓███  ░▒▒░░░░  ░░░░░  ░░░░▒▒░  ██████▒░░▒<animate attributeName="opacity" values="0;1" dur="0.1s" begin="0.90s" fill="freeze"/></text>
+          <text x="26" y="164" font-family="'SF Mono','Fira Code',monospace" font-size="8.2" fill="url(#asciiGradL)" opacity="0" letter-spacing="0.5">░░▒████ ░▒▓▓▓▒░ ░░░░░ ░▒▓▓▓▒░ ▓██████▓░░░▒<animate attributeName="opacity" values="0;1" dur="0.1s" begin="1.02s" fill="freeze"/></text>
+          <text x="26" y="176" font-family="'SF Mono','Fira Code',monospace" font-size="8.2" fill="url(#asciiGradL)" opacity="0" letter-spacing="0.5">░░▒████ ░▒▓███▓  ░░░░  ▓███▓▒░ ████████░░░▒<animate attributeName="opacity" values="0;1" dur="0.1s" begin="1.14s" fill="freeze"/></text>
+          <text x="26" y="188" font-family="'SF Mono','Fira Code',monospace" font-size="8.2" fill="url(#asciiGradL)" opacity="0" letter-spacing="0.5">░░░▓███  ░░░░░  ░░░░░░░  ░░░░░  ░█████▓░░░░<animate attributeName="opacity" values="0;1" dur="0.1s" begin="1.26s" fill="freeze"/></text>
+          <text x="26" y="200" font-family="'SF Mono','Fira Code',monospace" font-size="8.2" fill="url(#asciiGradL)" opacity="0" letter-spacing="0.5">░░░▓████  ░░░░░░░░░░░░░░░░░░░  ██████▓░░░░<animate attributeName="opacity" values="0;1" dur="0.1s" begin="1.38s" fill="freeze"/></text>
+          <text x="26" y="212" font-family="'SF Mono','Fira Code',monospace" font-size="8.2" fill="url(#asciiGradL)" opacity="0" letter-spacing="0.5">░░░▓█████  ░▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒░  ████████░░░<animate attributeName="opacity" values="0;1" dur="0.1s" begin="1.50s" fill="freeze"/></text>
+          <text x="26" y="224" font-family="'SF Mono','Fira Code',monospace" font-size="8.2" fill="url(#asciiGradL)" opacity="0" letter-spacing="0.5">░░░░▓████████▓▓▒▒▒▒▒▒▒▒▒▒▒▒▓▓████████▓░░░░<animate attributeName="opacity" values="0;1" dur="0.1s" begin="1.62s" fill="freeze"/></text>
+          <text x="26" y="236" font-family="'SF Mono','Fira Code',monospace" font-size="8.2" fill="url(#asciiGradL)" opacity="0" letter-spacing="0.5">░░░░░▓█████████████████████████████████░░░░░<animate attributeName="opacity" values="0;1" dur="0.1s" begin="1.74s" fill="freeze"/></text>
+          <text x="26" y="248" font-family="'SF Mono','Fira Code',monospace" font-size="8.2" fill="url(#asciiGradL)" opacity="0" letter-spacing="0.5">░░░░░░░▓██  ░░░░░░░░░░░░░░░░░░  ██▓░░░░░░░░<animate attributeName="opacity" values="0;1" dur="0.1s" begin="1.86s" fill="freeze"/></text>
+          <text x="26" y="260" font-family="'SF Mono','Fira Code',monospace" font-size="8.2" fill="url(#asciiGradL)" opacity="0" letter-spacing="0.5">░░░░░░▒███░ ░░░░░░░░░░░░░░░░░ ░███▒░░░░░░░<animate attributeName="opacity" values="0;1" dur="0.1s" begin="1.98s" fill="freeze"/></text>
+          <text x="26" y="272" font-family="'SF Mono','Fira Code',monospace" font-size="8.2" fill="url(#asciiGradL)" opacity="0" letter-spacing="0.5">░░░░░▒████▒░░░▒▒▒▒▒▒▒▒▒▒▒▒▒░░░▒████▒░░░░░░<animate attributeName="opacity" values="0;1" dur="0.1s" begin="2.10s" fill="freeze"/></text>
+          <text x="26" y="284" font-family="'SF Mono','Fira Code',monospace" font-size="8.2" fill="url(#asciiGradL)" opacity="0" letter-spacing="0.5">░░░░░░▒▒▒▒▒▒▒████████████████▒▒▒▒▒▒░░░░░░░<animate attributeName="opacity" values="0;1" dur="0.1s" begin="2.22s" fill="freeze"/></text>
+          <text x="26" y="296" font-family="'SF Mono','Fira Code',monospace" font-size="8.2" fill="url(#asciiGradL)" opacity="0" letter-spacing="0.5">░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░<animate attributeName="opacity" values="0;1" dur="0.1s" begin="2.34s" fill="freeze"/></text>
+
+          <!-- Name below ASCII -->
+          <text x="224" y="330" text-anchor="middle" font-family="'SF Mono','Fira Code',monospace" font-size="13" fill="#0F172A" font-weight="bold" opacity="0" letter-spacing="3" filter="url(#nameShadowL)">
+            MOHAMMED ASHIQ K
+            <animate attributeName="opacity" values="0;1" dur="0.5s" begin="2.5s" fill="freeze"/>
+          </text>
+          <rect x="100" y="336" width="248" height="1.5" fill="url(#accentGradL)" opacity="0" rx="1">
+            <animate attributeName="opacity" values="0;1" dur="0.4s" begin="2.7s" fill="freeze"/>
+          </rect>
+          <text x="224" y="356" text-anchor="middle" font-family="'SF Mono','Fira Code',monospace" font-size="10" fill="#0891B2" opacity="0" letter-spacing="2" filter="url(#glowCyanL)">
+            SOFTWARE ENGINEER
+            <animate attributeName="opacity" values="0;1" dur="0.4s" begin="2.9s" fill="freeze"/>
+          </text>
+          <text x="224" y="380" text-anchor="middle" font-family="'SF Mono','Fira Code',monospace" font-size="9" fill="#475569" opacity="0" letter-spacing="1">
+            📍 Malappuram, India
+            <animate attributeName="opacity" values="0;1" dur="0.4s" begin="3.1s" fill="freeze"/>
+          </text>
+          <!-- Blinking cursor -->
+          <rect x="218" y="390" width="12" height="2" fill="#06B6D4" rx="1" filter="url(#glowCyanL)">
+            <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
+          </rect>
+        </g>
+      </g>
+    </g>
+
+    <!-- Scanline sweep over left panel (subtle in light) -->
+    <rect x="0" y="-40" width="448" height="40" fill="url(#scanlineGradL)" opacity="0.4">
+      <animateTransform attributeName="transform" type="translate" values="0,-40;0,650" dur="5s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- ═══════════════════════════════════════════════
+         RIGHT PANEL - Professional Terminal (Light)
+    ═══════════════════════════════════════════════ -->
+    <!-- Right panel background -->
+    <rect x="448" y="0" width="732" height="610" fill="#FFFFFF" opacity="0.6"/>
+
+    <!-- Terminal window -->
+    <rect x="466" y="18" width="696" height="574" rx="12" ry="12" fill="rgba(248,250,252,0.95)" stroke="rgba(15,23,42,0.07)" stroke-width="1"/>
+    <!-- Soft shadow -->
+    <rect x="467" y="19" width="694" height="572" rx="11" ry="11" fill="none" stroke="rgba(15,23,42,0.04)" stroke-width="2"/>
+    <!-- Terminal top bar -->
+    <rect x="466" y="18" width="696" height="36" rx="12" ry="12" fill="rgba(15,23,42,0.04)"/>
+    <rect x="466" y="42" width="696" height="12" fill="rgba(248,250,252,0.95)"/>
+    <!-- Window controls -->
+    <circle cx="486" cy="36" r="5" fill="#FF5F57" opacity="0.9"/>
+    <circle cx="503" cy="36" r="5" fill="#FEBC2E" opacity="0.9"/>
+    <circle cx="520" cy="36" r="5" fill="#28C840" opacity="0.9"/>
+    <!-- Terminal title text -->
+    <text x="814" y="40" text-anchor="middle" fill="#64748B" font-family="'SF Mono','Fira Code',monospace" font-size="11" opacity="0.8">~/portfolio — bash</text>
+
+    <!-- ── GREETING ── -->
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;1" dur="0.4s" begin="1.0s" fill="freeze"/>
+      <text x="490" y="82" font-family="'SF Mono','Fira Code',monospace" font-size="11" fill="#16A34A">ashiq@dev</text>
+      <text x="564" y="82" font-family="'SF Mono','Fira Code',monospace" font-size="11" fill="#94A3B8">:</text>
+      <text x="572" y="82" font-family="'SF Mono','Fira Code',monospace" font-size="11" fill="#2563EB">~/portfolio</text>
+      <text x="648" y="82" font-family="'SF Mono','Fira Code',monospace" font-size="11" fill="#475569">$</text>
+      <text x="662" y="82" font-family="'SF Mono','Fira Code',monospace" font-size="11" fill="#0F172A"> whoami</text>
+    </g>
+
+    <!-- Hi greeting -->
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;1" dur="0.5s" begin="1.3s" fill="freeze"/>
+      <text x="490" y="106" font-family="'SF Mono','Fira Code',monospace" font-size="14" fill="#0F172A">Hi there <tspan fill="#D97706">👋</tspan> I'm</text>
+    </g>
+
+    <!-- Name - Big -->
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;1" dur="0.6s" begin="1.6s" fill="freeze"/>
+      <text x="490" y="136" font-family="'SF Mono','Fira Code',monospace" font-size="26" font-weight="bold" fill="url(#accentGradL)" filter="url(#nameShadowL)" letter-spacing="1">Mohammed Ashiq K</text>
+    </g>
+
+    <!-- ── ANIMATED TYPING ROLES ── -->
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;1" dur="0.4s" begin="1.9s" fill="freeze"/>
+      <text x="490" y="168" font-family="'SF Mono','Fira Code',monospace" font-size="14" fill="#94A3B8">→ </text>
+
+      <text x="506" y="168" font-family="'SF Mono','Fira Code',monospace" font-size="14" fill="#0891B2" filter="url(#glowCyanL)">
+        <animate attributeName="opacity" values="1;1;0;0;0;0;0;0;0;0;1;1" dur="12s" repeatCount="indefinite"/>
+        MERN Stack Developer
+      </text>
+      <text x="506" y="168" font-family="'SF Mono','Fira Code',monospace" font-size="14" fill="#7C3AED" filter="url(#glowPurpleL)">
+        <animate attributeName="opacity" values="0;0;1;1;0;0;0;0;0;0;0;0" dur="12s" repeatCount="indefinite"/>
+        Frontend Engineer
+      </text>
+      <text x="506" y="168" font-family="'SF Mono','Fira Code',monospace" font-size="14" fill="#059669">
+        <animate attributeName="opacity" values="0;0;0;0;1;1;0;0;0;0;0;0" dur="12s" repeatCount="indefinite"/>
+        Full Stack Developer
+      </text>
+      <text x="506" y="168" font-family="'SF Mono','Fira Code',monospace" font-size="14" fill="#2563EB" filter="url(#glowCyanL)">
+        <animate attributeName="opacity" values="0;0;0;0;0;0;1;1;0;0;0;0" dur="12s" repeatCount="indefinite"/>
+        Shopify &amp; WP Developer
+      </text>
+      <text x="506" y="168" font-family="'SF Mono','Fira Code',monospace" font-size="14" fill="#7C3AED" filter="url(#glowPurpleL)">
+        <animate attributeName="opacity" values="0;0;0;0;0;0;0;0;1;1;0;0" dur="12s" repeatCount="indefinite"/>
+        UI Engineer
+      </text>
+      <!-- Blinking cursor -->
+      <rect x="506" y="153" width="8" height="2" fill="#06B6D4" rx="1" filter="url(#glowCyanL)">
+        <animate attributeName="opacity" values="1;0;1" dur="0.8s" repeatCount="indefinite"/>
+        <animate attributeName="x" values="648;506;634;506;644;506;672;506;596" dur="12s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+
+    <!-- ── INFO SECTION ── -->
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;1" dur="0.4s" begin="2.0s" fill="freeze"/>
+      <text x="490" y="182" font-family="'SF Mono','Fira Code',monospace" font-size="9" fill="#94A3B8" opacity="0.7">── INFO ───────────────────────────────────────────────────────────────</text>
+    </g>
+
+    <!-- Location -->
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;1" dur="0.3s" begin="2.2s" fill="freeze"/>
+      <text x="490" y="207" font-family="'SF Mono','Fira Code',monospace" font-size="11.5" fill="#64748B">📍</text>
+      <text x="516" y="207" font-family="'SF Mono','Fira Code',monospace" font-size="11.5" fill="#94A3B8">location   </text>
+      <text x="616" y="207" font-family="'SF Mono','Fira Code',monospace" font-size="11.5" fill="#0F172A">Malappuram, Kerala, India</text>
+    </g>
+    <!-- Education -->
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;1" dur="0.3s" begin="2.4s" fill="freeze"/>
+      <text x="490" y="225" font-family="'SF Mono','Fira Code',monospace" font-size="11.5" fill="#64748B">🎓</text>
+      <text x="516" y="225" font-family="'SF Mono','Fira Code',monospace" font-size="11.5" fill="#94A3B8">education  </text>
+      <text x="616" y="225" font-family="'SF Mono','Fira Code',monospace" font-size="11.5" fill="#0F172A">BSc Computer Science · University of Calicut</text>
+    </g>
+    <!-- Current role -->
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;1" dur="0.3s" begin="2.6s" fill="freeze"/>
+      <text x="490" y="243" font-family="'SF Mono','Fira Code',monospace" font-size="11.5" fill="#64748B">💼</text>
+      <text x="516" y="243" font-family="'SF Mono','Fira Code',monospace" font-size="11.5" fill="#94A3B8">current    </text>
+      <text x="616" y="243" font-family="'SF Mono','Fira Code',monospace" font-size="11.5" fill="#0F172A">Software Engineer @ Codenex Solutions</text>
+    </g>
+    <!-- Focus -->
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;1" dur="0.3s" begin="2.8s" fill="freeze"/>
+      <text x="490" y="261" font-family="'SF Mono','Fira Code',monospace" font-size="11.5" fill="#64748B">🎯</text>
+      <text x="516" y="261" font-family="'SF Mono','Fira Code',monospace" font-size="11.5" fill="#94A3B8">focus      </text>
+      <text x="616" y="261" font-family="'SF Mono','Fira Code',monospace" font-size="11.5" fill="#0891B2" filter="url(#glowCyanL)">MERN Stack · Shopify · WordPress</text>
+    </g>
+    <!-- Portfolio -->
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;1" dur="0.3s" begin="3.0s" fill="freeze"/>
+      <text x="490" y="279" font-family="'SF Mono','Fira Code',monospace" font-size="11.5" fill="#64748B">🌐</text>
+      <text x="516" y="279" font-family="'SF Mono','Fira Code',monospace" font-size="11.5" fill="#94A3B8">portfolio  </text>
+      <text x="616" y="279" font-family="'SF Mono','Fira Code',monospace" font-size="11.5" fill="#7C3AED" filter="url(#glowPurpleL)">github.com/Ashiqcodenex-dev</text>
+    </g>
+    <!-- Email -->
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;1" dur="0.3s" begin="3.2s" fill="freeze"/>
+      <text x="490" y="297" font-family="'SF Mono','Fira Code',monospace" font-size="11.5" fill="#64748B">✉</text>
+      <text x="516" y="297" font-family="'SF Mono','Fira Code',monospace" font-size="11.5" fill="#94A3B8">email      </text>
+      <text x="616" y="297" font-family="'SF Mono','Fira Code',monospace" font-size="11.5" fill="#0F172A">ashiqkakkat01@gmail.com</text>
+    </g>
+
+    <!-- ── SKILLS SECTION ── -->
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;1" dur="0.4s" begin="3.4s" fill="freeze"/>
+      <text x="490" y="318" font-family="'SF Mono','Fira Code',monospace" font-size="9" fill="#94A3B8" opacity="0.7">── SKILLS ─────────────────────────────────────────────────────────────</text>
+    </g>
+
+    <!-- Skills Pills - Row 1 (Light) -->
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;1" dur="0.25s" begin="3.5s" fill="freeze"/>
+      <rect x="490" y="328" width="58" height="22" rx="11" fill="url(#pillGradL)" stroke="rgba(8,145,178,0.35)" stroke-width="1"/>
+      <text x="519" y="343" text-anchor="middle" font-family="'SF Mono','Fira Code',monospace" font-size="10" fill="#0891B2" filter="url(#glowCyanL)">React</text>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;1" dur="0.25s" begin="3.65s" fill="freeze"/>
+      <rect x="556" y="328" width="62" height="22" rx="11" fill="url(#pillGradL)" stroke="rgba(124,58,237,0.35)" stroke-width="1"/>
+      <text x="587" y="343" text-anchor="middle" font-family="'SF Mono','Fira Code',monospace" font-size="10" fill="#7C3AED" filter="url(#glowPurpleL)">Next.js</text>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;1" dur="0.25s" begin="3.80s" fill="freeze"/>
+      <rect x="626" y="328" width="64" height="22" rx="11" fill="url(#pillGradL)" stroke="rgba(5,150,105,0.35)" stroke-width="1"/>
+      <text x="658" y="343" text-anchor="middle" font-family="'SF Mono','Fira Code',monospace" font-size="10" fill="#059669">Node.js</text>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;1" dur="0.25s" begin="3.95s" fill="freeze"/>
+      <rect x="698" y="328" width="84" height="22" rx="11" fill="url(#pillGradL)" stroke="rgba(37,99,235,0.35)" stroke-width="1"/>
+      <text x="740" y="343" text-anchor="middle" font-family="'SF Mono','Fira Code',monospace" font-size="10" fill="#2563EB" filter="url(#glowCyanL)">TypeScript</text>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;1" dur="0.25s" begin="4.10s" fill="freeze"/>
+      <rect x="790" y="328" width="76" height="22" rx="11" fill="url(#pillGradL)" stroke="rgba(5,150,105,0.35)" stroke-width="1"/>
+      <text x="828" y="343" text-anchor="middle" font-family="'SF Mono','Fira Code',monospace" font-size="10" fill="#059669">MongoDB</text>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;1" dur="0.25s" begin="4.25s" fill="freeze"/>
+      <rect x="874" y="328" width="68" height="22" rx="11" fill="url(#pillGradL)" stroke="rgba(124,58,237,0.35)" stroke-width="1"/>
+      <text x="908" y="343" text-anchor="middle" font-family="'SF Mono','Fira Code',monospace" font-size="10" fill="#7C3AED" filter="url(#glowPurpleL)">Express</text>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;1" dur="0.25s" begin="4.40s" fill="freeze"/>
+      <rect x="950" y="328" width="68" height="22" rx="11" fill="url(#pillGradL)" stroke="rgba(8,145,178,0.35)" stroke-width="1"/>
+      <text x="984" y="343" text-anchor="middle" font-family="'SF Mono','Fira Code',monospace" font-size="10" fill="#0891B2" filter="url(#glowCyanL)">Shopify</text>
+    </g>
+
+    <!-- Skills Pills - Row 2 (Light) -->
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;1" dur="0.25s" begin="4.55s" fill="freeze"/>
+      <rect x="490" y="358" width="86" height="22" rx="11" fill="url(#pillGradL)" stroke="rgba(5,150,105,0.35)" stroke-width="1"/>
+      <text x="533" y="373" text-anchor="middle" font-family="'SF Mono','Fira Code',monospace" font-size="10" fill="#059669">WordPress</text>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;1" dur="0.25s" begin="4.70s" fill="freeze"/>
+      <rect x="584" y="358" width="68" height="22" rx="11" fill="url(#pillGradL)" stroke="rgba(8,145,178,0.35)" stroke-width="1"/>
+      <text x="618" y="373" text-anchor="middle" font-family="'SF Mono','Fira Code',monospace" font-size="10" fill="#0891B2" filter="url(#glowCyanL)">Tailwind</text>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;1" dur="0.25s" begin="4.85s" fill="freeze"/>
+      <rect x="660" y="358" width="44" height="22" rx="11" fill="url(#pillGradL)" stroke="rgba(124,58,237,0.35)" stroke-width="1"/>
+      <text x="682" y="373" text-anchor="middle" font-family="'SF Mono','Fira Code',monospace" font-size="10" fill="#7C3AED" filter="url(#glowPurpleL)">PHP</text>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;1" dur="0.25s" begin="5.00s" fill="freeze"/>
+      <rect x="712" y="358" width="42" height="22" rx="11" fill="url(#pillGradL)" stroke="rgba(5,150,105,0.35)" stroke-width="1"/>
+      <text x="733" y="373" text-anchor="middle" font-family="'SF Mono','Fira Code',monospace" font-size="10" fill="#059669">Git</text>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;1" dur="0.25s" begin="5.15s" fill="freeze"/>
+      <rect x="762" y="358" width="64" height="22" rx="11" fill="url(#pillGradL)" stroke="rgba(37,99,235,0.35)" stroke-width="1"/>
+      <text x="794" y="373" text-anchor="middle" font-family="'SF Mono','Fira Code',monospace" font-size="10" fill="#2563EB" filter="url(#glowCyanL)">Three.js</text>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;1" dur="0.25s" begin="5.30s" fill="freeze"/>
+      <rect x="834" y="358" width="56" height="22" rx="11" fill="url(#pillGradL)" stroke="rgba(124,58,237,0.35)" stroke-width="1"/>
+      <text x="862" y="373" text-anchor="middle" font-family="'SF Mono','Fira Code',monospace" font-size="10" fill="#7C3AED" filter="url(#glowPurpleL)">Liquid</text>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;1" dur="0.25s" begin="5.45s" fill="freeze"/>
+      <rect x="898" y="358" width="54" height="22" rx="11" fill="url(#pillGradL)" stroke="rgba(5,150,105,0.35)" stroke-width="1"/>
+      <text x="925" y="373" text-anchor="middle" font-family="'SF Mono','Fira Code',monospace" font-size="10" fill="#059669">Redux</text>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;1" dur="0.25s" begin="5.60s" fill="freeze"/>
+      <rect x="960" y="358" width="56" height="22" rx="11" fill="url(#pillGradL)" stroke="rgba(8,145,178,0.35)" stroke-width="1"/>
+      <text x="988" y="373" text-anchor="middle" font-family="'SF Mono','Fira Code',monospace" font-size="10" fill="#0891B2" filter="url(#glowCyanL)">REST</text>
+    </g>
+
+    <!-- ── SOCIAL SECTION ── -->
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;1" dur="0.4s" begin="5.7s" fill="freeze"/>
+      <text x="490" y="402" font-family="'SF Mono','Fira Code',monospace" font-size="9" fill="#94A3B8" opacity="0.7">── CONNECT ────────────────────────────────────────────────────────────</text>
+    </g>
+
+    <!-- GitHub icon -->
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;1" dur="0.3s" begin="5.85s" fill="freeze"/>
+      <rect x="490" y="412" width="120" height="32" rx="8" fill="rgba(15,23,42,0.04)" stroke="rgba(15,23,42,0.10)" stroke-width="1"/>
+      <text x="504" y="432" font-family="'SF Mono','Fira Code',monospace" font-size="14" fill="#0F172A">⌬</text>
+      <text x="522" y="433" font-family="'SF Mono','Fira Code',monospace" font-size="11" fill="#0F172A">GitHub</text>
+    </g>
+
+    <!-- LinkedIn icon -->
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;1" dur="0.3s" begin="6.00s" fill="freeze"/>
+      <rect x="618" y="412" width="120" height="32" rx="8" fill="rgba(8,145,178,0.06)" stroke="rgba(8,145,178,0.2)" stroke-width="1"/>
+      <text x="632" y="432" font-family="'SF Mono','Fira Code',monospace" font-size="14" fill="#0891B2" filter="url(#glowCyanL)">in</text>
+      <text x="650" y="433" font-family="'SF Mono','Fira Code',monospace" font-size="11" fill="#0891B2">LinkedIn</text>
+    </g>
+
+    <!-- Portfolio icon -->
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;1" dur="0.3s" begin="6.15s" fill="freeze"/>
+      <rect x="746" y="412" width="120" height="32" rx="8" fill="rgba(124,58,237,0.06)" stroke="rgba(124,58,237,0.2)" stroke-width="1"/>
+      <text x="760" y="432" font-family="'SF Mono','Fira Code',monospace" font-size="14" fill="#7C3AED" filter="url(#glowPurpleL)">◈</text>
+      <text x="778" y="433" font-family="'SF Mono','Fira Code',monospace" font-size="11" fill="#7C3AED">Portfolio</text>
+    </g>
+
+    <!-- Email icon -->
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;1" dur="0.3s" begin="6.30s" fill="freeze"/>
+      <rect x="874" y="412" width="120" height="32" rx="8" fill="rgba(5,150,105,0.06)" stroke="rgba(5,150,105,0.2)" stroke-width="1"/>
+      <text x="888" y="432" font-family="'SF Mono','Fira Code',monospace" font-size="14" fill="#059669">✉</text>
+      <text x="906" y="433" font-family="'SF Mono','Fira Code',monospace" font-size="11" fill="#059669">Email</text>
+    </g>
+
+    <!-- ── BOTTOM TERMINAL PROMPT ── -->
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;1" dur="0.4s" begin="6.5s" fill="freeze"/>
+      <text x="490" y="465" font-family="'SF Mono','Fira Code',monospace" font-size="11" fill="#16A34A">ashiq@dev</text>
+      <text x="564" y="465" font-family="'SF Mono','Fira Code',monospace" font-size="11" fill="#94A3B8">:</text>
+      <text x="572" y="465" font-family="'SF Mono','Fira Code',monospace" font-size="11" fill="#2563EB">~/portfolio</text>
+      <text x="648" y="465" font-family="'SF Mono','Fira Code',monospace" font-size="11" fill="#475569">$</text>
+      <rect x="660" y="453" width="8" height="13" fill="#06B6D4" rx="1" filter="url(#glowCyanL)" opacity="0.9">
+        <animate attributeName="opacity" values="0.9;0;0.9" dur="1s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+
+    <!-- ── STATS BAR ── -->
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;1" dur="0.5s" begin="6.8s" fill="freeze"/>
+      <line x1="490" y1="485" x2="1140" y2="485" stroke="rgba(15,23,42,0.06)" stroke-width="1"/>
+
+      <circle cx="500" cy="500" r="3.5" fill="#059669">
+        <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/>
+      </circle>
+      <text x="510" y="504" font-family="'SF Mono','Fira Code',monospace" font-size="10" fill="#475569">Available for hire</text>
+
+      <text x="640" y="504" font-family="'SF Mono','Fira Code',monospace" font-size="10" fill="#CBD5E1">·</text>
+      <text x="656" y="504" font-family="'SF Mono','Fira Code',monospace" font-size="10" fill="#475569">Experience: 1+ year</text>
+
+      <text x="780" y="504" font-family="'SF Mono','Fira Code',monospace" font-size="10" fill="#CBD5E1">·</text>
+      <text x="796" y="504" font-family="'SF Mono','Fira Code',monospace" font-size="10" fill="#475569">+91 8089478789</text>
+
+      <text x="896" y="504" font-family="'SF Mono','Fira Code',monospace" font-size="10" fill="#CBD5E1">·</text>
+      <text x="912" y="504" font-family="'SF Mono','Fira Code',monospace" font-size="10" fill="#475569">Open to Remote</text>
+    </g>
+
+    <!-- ── VERSION/BUILD LINE ── -->
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;1" dur="0.4s" begin="7.0s" fill="freeze"/>
+      <text x="490" y="540" font-family="'SF Mono','Fira Code',monospace" font-size="9.5" fill="#CBD5E1">// Building the future, one commit at a time  ·  v2025.07 · Kerala, India</text>
+    </g>
+
+    <!-- ── EXPERIENCE TIMELINE ── -->
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;1" dur="0.4s" begin="7.2s" fill="freeze"/>
+      <text x="490" y="562" font-family="'SF Mono','Fira Code',monospace" font-size="9" fill="#94A3B8">Techolas</text>
+      <text x="540" y="556" font-family="'SF Mono','Fira Code',monospace" font-size="7" fill="#CBD5E1">08/24–01/25</text>
+      <rect x="490" y="564" width="60" height="3" rx="1.5" fill="#7C3AED" opacity="0.5"/>
+
+      <text x="560" y="562" font-family="'SF Mono','Fira Code',monospace" font-size="9" fill="#94A3B8">Addax</text>
+      <text x="562" y="556" font-family="'SF Mono','Fira Code',monospace" font-size="7" fill="#CBD5E1">06–09/25</text>
+      <rect x="560" y="564" width="45" height="3" rx="1.5" fill="#06B6D4" opacity="0.6"/>
+
+      <text x="614" y="562" font-family="'SF Mono','Fira Code',monospace" font-size="9" fill="#059669">Codenex</text>
+      <text x="614" y="556" font-family="'SF Mono','Fira Code',monospace" font-size="7" fill="#CBD5E1">09/25–now</text>
+      <rect x="614" y="564" width="52" height="3" rx="1.5" fill="#059669" opacity="0.6">
+        <animate attributeName="width" values="0;52" dur="1s" begin="7.5s" fill="freeze"/>
+      </rect>
+
+      <line x1="490" y1="566" x2="666" y2="566" stroke="rgba(15,23,42,0.06)" stroke-width="1"/>
+    </g>
+
+    <!-- ── OUTER BORDER SHIMMER ── -->
+    <rect x="1" y="1" width="1178" height="608" rx="19" ry="19" fill="none" stroke="url(#shimmerGradL)" stroke-width="1.5" opacity="0.8"/>
+
+  </g>
+</svg>
